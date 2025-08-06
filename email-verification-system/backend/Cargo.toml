@@ -1,0 +1,23 @@
+[package]
+name = "email-verification-system"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+actix-web = "4.0"
+tokio = { version = "1", features = ["full"] }
+lettre = { version = "0.10", features = ["smtp-transport"] }
+trust-dns-resolver = "0.20"
+csv = "1.1"
+serde = { version = "1.0", features = ["derive"] }
+reqwest = { version = "0.11", features = ["blocking", "json"] }
+fuzzy-matcher = "0.3"
+[dependencies]
+validator = "0.16"
+regex = "1.10"
+hashbrown = "0.14"
+actix-governor = "0.4"
+chrono = { version = "0.4", features = ["serde"] }
+actix-multipart = "0.4"
+futures = "0.3"
+uuid = { version = "1", features = ["v4", "serde"] }
